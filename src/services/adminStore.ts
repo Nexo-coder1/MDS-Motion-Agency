@@ -60,7 +60,7 @@ export interface Invite { id: string; email: string; role: Role; sent: string; _
 export interface Lead { id: string; name: string; platform: string; handle: string; status: LStatus; priority: 'High' | 'Medium' | 'Low'; owner: string | null; quality: number; niche: string; deleted: boolean; archived: boolean; claimedAt: number | null; }
 export interface Transfer { id: string; leadId: string; from: string; to: string; reason: string; status: 'Pending' | 'Approved' | 'Rejected'; }
 export interface HistRow { id: string; leadId: string; to: string | null; by: string; at: string; _ts?: number; }
-export interface Tpl { id: string; name: string; kind: 'First contact' | 'Follow-up' | 'Custom'; platform: string; lang: 'EN' | 'HI'; body: string; }
+export interface Tpl { id: string; name: string; kind: 'First contact' | 'Follow-up' | 'Custom'; platform: string; lang: 'EN' | 'HI'; body: string; active?: boolean; }
 export interface Reply { id: string; leadId: string; category: string; text: string; at: string; _ts?: number; }
 export interface FU { id: string; leadId: string; due: string; reason: string; done: boolean; time?: string; cancelled?: boolean; }
 export interface Task { id: string; title: string; done: boolean; }

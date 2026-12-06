@@ -55,7 +55,7 @@ export interface Project {
   notes: string; comments: string[];
 }
 export interface Client { id: string; name: string; email: string; phone: string; company: string; notes: string; }
-export interface Activity { id: string; cat: 'Lead' | 'Message' | 'Follow-up' | 'Project' | 'Payment' | 'Admin'; text: string; at: string; kind?: string; leadId?: string; }
+export interface Activity { id: string; cat: 'Lead' | 'Message' | 'Follow-up' | 'Project' | 'Payment' | 'Admin'; text: string; at: string; kind?: string; leadId?: string; _ts?: number; }
 
 /** Label shown in the User App for the Owner. The stored value is the Firebase Auth UID (OWNER_UID). */
 export const OWNER_LABEL = 'Owner';

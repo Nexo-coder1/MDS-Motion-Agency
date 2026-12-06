@@ -1,0 +1,19 @@
+{
+  "name": "MDS Motion Agency — Lead Manager",
+  "short_name": "MDS Motion",
+  "description": "Premium lead management workspace for MDS Motion Agency.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FFFFFF",
+  "theme_color": "#800020",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

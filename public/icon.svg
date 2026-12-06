@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#800020"/>
+      <stop offset="1" stop-color="#B3263F"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="44" fill="url(#g)"/>
+  <text x="96" y="132" font-family="-apple-system, Segoe UI, Roboto, sans-serif" font-size="108" font-weight="800" fill="#FFFFFF" text-anchor="middle">M</text>
+</svg>
